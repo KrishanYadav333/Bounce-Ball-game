@@ -1,0 +1,2 @@
+# No external dependencies required
+# tkinter comes pre-installed with Python
